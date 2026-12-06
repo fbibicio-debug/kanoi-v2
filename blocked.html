@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kanoi · Pausa forçada</title>
+<style>
+:root{--bg:#fff3e6;--tx:#4a3022;--mut:#9b7a64;--sc:255,228,200;--cube:#ffa24f}
+@media(prefers-color-scheme:dark){:root{--bg:#2b1f17;--tx:#fdeee0;--mut:#cfae92;--sc:43,31,23}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:linear-gradient(rgba(var(--sc),.66),rgba(var(--sc),.66)),url(bg-desktop.jpg) center/cover no-repeat var(--bg);color:var(--tx);font-family:ui-rounded,"Baloo 2","Nunito","SF Pro Rounded",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:14px}
+#bs{min-width:150px;border:2px dashed var(--mut);border-radius:16px;padding:10px 16px;color:var(--mut);font-weight:700}
+.sq{width:72px;height:72px;background:var(--cube);border-radius:15px;border:2px solid rgba(74,48,34,.35);position:relative;animation:bob 2.4s ease-in-out infinite}
+.sq b{position:absolute;top:23px;width:10px;height:10px;border-radius:50%;background:#4a3022}.sq b:first-child{left:18px}.sq b:last-child{right:18px}
+.sq::after{content:"";position:absolute;left:24px;top:41px;width:18px;height:9px;border-bottom:3px solid #4a3022;border-radius:0 0 18px 18px}
+@keyframes bob{50%{transform:translateY(-8px)}}
+h1{margin:6px 0 0;font-size:26px}
+p{max-width:380px;margin:0;font-size:18px;line-height:1.35}
+#bt{font-size:54px;font-weight:800;letter-spacing:2px}
+#site{color:var(--mut);font-size:15px;font-weight:700}
+</style></head><body>
+<div id="bs">kanoi block</div>
+<div class="sq"><b></b><b></b></div>
+<h1>Pausa forçada</h1>
+<p id="msg">Você pediu, então vou segurar o site um pouquinho. Levanta, bebe uma água, respira. Já já ele volta.</p>
+<div id="bt">--:--</div>
+<div id="site"></div>
+<script src="blocked.js"></script>
+</body></html>
